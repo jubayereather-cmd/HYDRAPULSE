@@ -1,0 +1,6 @@
+{
+  "name": "HydraPulse — Zero-Sugar Cellular Hydration",
+  "description": "US & Canada D2C daily electrolyte and hydration sticks storefront featuring subscription bundles, clean mineral ingredients, and instant order confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
